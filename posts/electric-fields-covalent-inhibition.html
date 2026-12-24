@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article Review: Protein Electric Fields and Covalent Inhibition | The Listening Booth</title>
+  <link rel="stylesheet" href="../style.css">
+
+  <!-- MathJax: turns $...$ into rendered math -->
+  <script>
+    MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+  <header>
+    <!-- Make these match the nav on your other pages -->
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../music.html">Music and Design</a>
+      <a href="../index.html#research">Notes</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h1>Article Review: Protein Electric Fields Enable Faster and Longer-Lasting Covalent Inhibition of β-Lactamases</h1>
+      <p>Paper: Ji et al., <cite>J. Am. Chem. Soc.</cite> 2022, 144, 20947–20954. <a href="https://doi.org/10.1021/jacs.2c09876">Read it here</a>.</p>
+
+      <!-- TODO: this section is worded very closely to the paper's own abstract. Rewrite or delete. -->
+      <section>
+        <h2>Abstract</h2>
+        <p>Covalent drug design has been focused on crafting reactive groups of proper electrophilicity and positioning toward targeted amino-acid nucleophiles. This research team found out that environmental electric fields projected onto reactive chemical bonds impacted covalent inhibition of TEM-1 β-lactamase by avibactam. They found that the magnitudes of the electric fields exerted by the TEM active site onto avibactam's reactive carbonyl demonstrate an electrostatic gating effect that simultaneously promotes new bond formation and suppresses the reverse dissociation. These findings suggest new design principles of covalent drug design and off-target site prediction.</p>
+      </section>
+
+      <section>
+        <h2>Introduction</h2>
+        <p>Covalent drug development basically relies on the idea of making an electrophilic warhead that, following specific binding to the target protein, positions to rapidly react with a proximal amino-acid residue and minimally to off-target sites. Achieving this specificity is attributed to using moderate electrophiles as a warhead, addressing highly nucleophilic and sterically accessible protein residues, and enforcing proximity upon binding. These design principles, based solely on intrinsic reactivity and atom locality, have limited power in predicting covalent inhibitors' potency.</p>
+      </section>
+
+      <section>
+        <h2>Summary</h2>
+        <p>The current covalent drug design pipeline revolves around making the best electrophile (most reactive) warhead, how nucleophilic the target residue is, and how well the drug's shape aligns with the binding pocket. The problem is, none of these can explain why the same warhead reacts fast at one protein site and barely at all somewhere else (an analogous binding pocket in another protein, or a different location on the same protein). The researchers are arguing that the local electric field controls reaction rate.</p>
+        <p>Their system used TEM-1 β-lactamase (driver of antibiotic resistance) and avibactam (AVB), a reversible covalent inhibitor drug. Normally, the TEM-1 β-lactamase S70 residue attacks and breaks down penicillin-type antibiotics. AVB hijacks the exact S70 nucleophilic attack, forming a stable covalent acyl-enzyme complex, blocking the enzyme and preventing turnover (can slowly reverse over time).</p>
+        <!-- TODO: your note had an unfinished sentence here that started with "They" -->
+
+        <h3>How did they do this?</h3>
+        <ol>
+          <!-- TODO: check "backbone amine". Should this be "backbone amide"? -->
+          <li>By using a clever mutation trick, swapping a backbone amine (A237) for a backbone ester, they effectively removed the H-bond that contributes to the electric field, without changing the residue's identity (not possible via the typical mutagenesis route).</li>
+          <li>Measured the actual electric field via Vibrational Stark Spectroscopy: isotope-labeled carbonyl groups that act as field sensors. The IR vibration frequency of these carbonyl groups shifts depending on field strength.</li>
+          <li>Measured reaction kinetics.</li>
+          <li>Correlated field strength directly with reaction rate/energy barriers.</li>
+        </ol>
+
+        <h3>What they found</h3>
+        <ul>
+          <li>The active site electric field is massive (~150–170 $\frac{MV}{cm}$) and accounts for ~7–9 orders of magnitude of rate enhancement for both the natural substrate and AVB. Basically, without the field the chemistry is impossible.</li>
+          <li>AVB experiences a smaller field once it's already bound (covalent complex). It's an indicator of a good drug: strong field in $\rightarrow$ fast bond formation $\rightarrow$ field weakens post-complex formation $\rightarrow$ slow reversal (dissociation). They called this electrostatic gating.</li>
+          <li>Eliminating the H-bond (ester mutation) tanked both the field and reaction rates, confirming the field-rate link isn't just correlation.</li>
+        </ul>
+      </section>
+
+      
+    </article>
+  </main>
+</body>
+</html>
